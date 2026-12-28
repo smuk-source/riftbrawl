@@ -1,5 +1,7 @@
 # 🏍️ Riftbrawl v3
 
+https://github.com/smuk-source/riftbrawl/blob/main/Screenshot_20261228-224329.png
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![WebGL 2.0](https://img.shields.io/badge/WebGL-2.0-orange.svg)](https://khronos.org/webgl/)
 [![Mobile Friendly](https://img.shields.io/badge/Mobile-Responsive-brightgreen.svg)]()
